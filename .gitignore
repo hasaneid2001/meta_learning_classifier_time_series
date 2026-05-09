@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.claude/
+
+# GitHub rejects regular git blobs over 100 MB.
+data/raw/R2.csv

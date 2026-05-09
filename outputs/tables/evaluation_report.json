@@ -1,0 +1,186 @@
+{
+  "label_type": "best_family",
+  "best_classifier": "ExtraTrees",
+  "best_params": {
+    "n_estimators": 800,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "max_depth": 15
+  },
+  "cv_scores": {
+    "RandomForest": 0.2934,
+    "ExtraTrees": 0.3029,
+    "HistGradientBoosting": 0.2751,
+    "GradientBoosting": 0.2685,
+    "DecisionTree": 0.2571,
+    "LogisticRegression": 0.29,
+    "KNN": 0.263,
+    "SVC_RBF": 0.298,
+    "MLP": 0.2277,
+    "ExtraTrees_tuned": 0.3171,
+    "SVC_RBF_tuned": 0.3124,
+    "RandomForest_tuned": 0.3136,
+    "Stacking_tuned": 0.3119
+  },
+  "cv_metric": "f1_macro",
+  "test_accuracy": 0.4141145139813582,
+  "test_precision": 0.38509931779292594,
+  "test_recall": 0.4141145139813582,
+  "test_f1": 0.35670827523387644,
+  "test_f1_macro": 0.27231069783012324,
+  "grouped_cv_f1": 0.15072303958974742,
+  "confusion_matrix": [
+    [
+      125,
+      1,
+      12,
+      198,
+      30
+    ],
+    [
+      37,
+      1,
+      3,
+      96,
+      11
+    ],
+    [
+      40,
+      0,
+      10,
+      122,
+      28
+    ],
+    [
+      80,
+      1,
+      9,
+      410,
+      43
+    ],
+    [
+      34,
+      0,
+      4,
+      131,
+      76
+    ]
+  ],
+  "class_names": [
+    "ARIMA",
+    "Ensemble",
+    "Linear",
+    "Smoothing",
+    "TreeML"
+  ],
+  "feature_columns": [
+    "length",
+    "cv",
+    "skewness",
+    "kurtosis",
+    "iqr_std_ratio",
+    "entropy",
+    "acf_lag1",
+    "acf_lag2",
+    "acf_lag5",
+    "acf_lag10",
+    "mean_abs_acf",
+    "max_abs_acf",
+    "first_acf_zero",
+    "pacf_lag1",
+    "pacf_lag2",
+    "mean_abs_pacf",
+    "trend_strength",
+    "trend_slope_n",
+    "seasonality_strength",
+    "adf_pvalue",
+    "is_stationary",
+    "dominant_period",
+    "period_strength",
+    "period_ratio",
+    "spectral_entropy",
+    "hurst",
+    "sample_entropy",
+    "diff_std_ratio",
+    "diff_kurt",
+    "diff_acf1",
+    "diff_skew",
+    "mean_crossing_rate",
+    "rolling_std_cv"
+  ],
+  "n_train": 4506,
+  "n_test": 1502,
+  "calibrated": true,
+  "baselines": {
+    "random_choice": 0.2,
+    "majority_always": 0.3615,
+    "meta_learner": 0.4141
+  },
+  "feature_importances": {
+    "spectral_entropy": 0.045062,
+    "period_strength": 0.043929,
+    "acf_lag10": 0.040009,
+    "hurst": 0.037519,
+    "acf_lag5": 0.037395,
+    "trend_slope_n": 0.036287,
+    "diff_std_ratio": 0.035381,
+    "diff_acf1": 0.035141,
+    "mean_abs_acf": 0.03426,
+    "acf_lag2": 0.033382,
+    "max_abs_acf": 0.033241,
+    "pacf_lag1": 0.032318,
+    "acf_lag1": 0.032052,
+    "seasonality_strength": 0.0316,
+    "trend_strength": 0.031414,
+    "skewness": 0.031307,
+    "adf_pvalue": 0.030541,
+    "mean_crossing_rate": 0.030247,
+    "iqr_std_ratio": 0.030229,
+    "sample_entropy": 0.030171,
+    "diff_skew": 0.029699,
+    "rolling_std_cv": 0.029142,
+    "diff_kurt": 0.028764,
+    "mean_abs_pacf": 0.028009,
+    "kurtosis": 0.027722,
+    "entropy": 0.027678,
+    "pacf_lag2": 0.026723,
+    "dominant_period": 0.024943,
+    "period_ratio": 0.024005,
+    "first_acf_zero": 0.021204,
+    "cv": 0.019031,
+    "is_stationary": 0.012248,
+    "length": 0.009347
+  },
+  "per_class_metrics": {
+    "ARIMA": {
+      "precision": 0.3956,
+      "recall": 0.3415,
+      "f1-score": 0.3666,
+      "support": 366.0
+    },
+    "Ensemble": {
+      "precision": 0.3333,
+      "recall": 0.0068,
+      "f1-score": 0.0132,
+      "support": 148.0
+    },
+    "Linear": {
+      "precision": 0.2632,
+      "recall": 0.05,
+      "f1-score": 0.084,
+      "support": 200.0
+    },
+    "Smoothing": {
+      "precision": 0.4284,
+      "recall": 0.7551,
+      "f1-score": 0.5467,
+      "support": 543.0
+    },
+    "TreeML": {
+      "precision": 0.4043,
+      "recall": 0.3102,
+      "f1-score": 0.351,
+      "support": 245.0
+    }
+  }
+}
